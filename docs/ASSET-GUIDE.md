@@ -9,7 +9,7 @@ public/assets/
 │       ├── artifact.webp      # 主图 769×765，透明底
 │       ├── detail-01.webp     # 小口、收颈与双侧贯耳，640×480
 │       ├── detail-02.webp     # 鼓腹与器身彩绘，640×480
-│       └── （待接入）digital-human.mp4 / poster.webp / subtitle.vtt
+│       └── digital-human.mp4 / poster.webp（已接入；字幕可选）
 ├── series/                    # 系列抽屉中其他四件的缩略图
 │   ├── yucong.webp
 │   ├── taogui.webp
@@ -68,9 +68,9 @@ docs/source/
 
 如需新增局部：放入 `public/assets/artifacts/caihu/`，在 `caihu.json` 的 `sections[].details[]` 中添加 `src`、`title`、`caption`、`alt`。图片查看器会自动提供放大、拖动和键盘关闭。
 
-### 2.3 数字人口播（待接入）
+### 2.3 数字人口播（已接入）
 
-八章口播文稿已提供；成片、封面与字幕尚未提供。当前 `ip.status = "reserved"`，页面只显示占位屏，不请求视频资源。收到材料后放到：
+八章口播文稿已提供；成片、封面与字幕尚未提供。当前 `ip.status = "ready"`，页面显示数字人视频与封面。替换视频或补充字幕时放到：
 
 ```text
 public/assets/artifacts/caihu/digital-human.mp4
